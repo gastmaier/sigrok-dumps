@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+I3C Dynamic Address Assignment (DAA)
+-------------------------------------------------------------------------------
+
+This capture demonstrates the I3C ENTDAA (Enter Dynamic Address Assignment)
+command and the subsequent DAA procedure.
+
+Logic analyzer setup
+---------------------
+
+  Probe       I3C
+  ----------------
+  0           SDA
+  1           SCL
+
+The logic analyzer used was Analog Devices ADALM2000 at 100 MHz samplerate.

@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+I3C In-Band Interrupt with Mandatory Data Byte
+-------------------------------------------------------------------------------
+
+This capture shows an I3C IBI (In-Band Interrupt) with MDB (Mandatory Data
+Byte) but no additional data bytes.
+
+Logic analyzer setup
+---------------------
+
+The logic analyzer used was an ADALM2000/M2K (at 100 MHz):
+
+  Probe       I3C pin
+  -------------------
+  1           SDA (Serial Data)
+  2           SCL (Serial Clock)
+
+Protocol decoder setup
+----------------------
+
+Channel assignment:
+  - probe1: SDA (Serial Data Line)
+  - probe2: SCL (Serial Clock Line)
+

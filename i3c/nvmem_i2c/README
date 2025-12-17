@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+I2C NVMEM Read
+-------------------------------------------------------------------------------
+
+The capture contains I2C transactions reading from an NVMEM device
+
+Data read: "ADISDPEVAL-AD4062-ARDZ'Low Power, 16-Bit"
+
+Logic analyzer setup
+---------------------
+
+The logic analyzer used was an ADALM2000/M2K (at 5 MHz):
+
+  Probe       I2C pin
+  -------------------
+  1           SDA (Serial Data)
+  2           SCL (Serial Clock)
+
+Protocol decoder setup
+----------------------
+
+Channel assignment:
+  - probe1: SDA (Serial Data Line)
+  - probe2: SCL (Serial Clock Line)
+
+The decoder detects I2C transfers based on the absence of I3C's Broadcast
+Address (0x7E) and matches to discovered I3C addresses from previous I3C SDR
+transfers.

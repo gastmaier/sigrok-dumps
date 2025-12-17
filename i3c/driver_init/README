@@ -1,0 +1,23 @@
+-------------------------------------------------------------------------------
+I3C driver initialization
+-------------------------------------------------------------------------------
+
+This capture shows I3C SDR (Single Data Rate) mode transfers during driver
+probe of an I3C device.
+
+Logic analyzer setup
+---------------------
+
+The logic analyzer used was an ADALM2000/M2K (at 100 MHz):
+
+  Probe       I3C pin
+  -------------------
+  1           SDA (Serial Data)
+  2           SCL (Serial Clock)
+
+Protocol decoder setup
+----------------------
+
+Channel assignment:
+  - probe1: SDA (Serial Data Line)
+  - probe2: SCL (Serial Clock Line)
